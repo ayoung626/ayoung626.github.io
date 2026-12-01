@@ -1,6 +1,6 @@
 {
     "username": "Cobalt626",
-    "puzzle_rating": 1518,
+    "puzzle_rating": 1492,
     "highest_puzzle_rating": 1804,
     "puzzle_rush_best": 35,
     "rapid_rating": 1181,
@@ -15,12 +15,8 @@
         "loss": 42,
         "draw": 2
     },
-    "active_game_streak": 385,
+    "active_game_streak": 386,
     "rating_history": [
-        {
-            "date": "2026-06-04",
-            "rating": 1592
-        },
         {
             "date": "2026-06-05",
             "rating": 1621
@@ -736,7 +732,11 @@
         {
             "date": "2026-11-30",
             "rating": 1518
+        },
+        {
+            "date": "2026-12-01",
+            "rating": 1492
         }
     ],
-    "last_updated": "2026-11-30T17:59:12.008657+00:00"
+    "last_updated": "2026-12-01T08:24:21.504251+00:00"
 }
